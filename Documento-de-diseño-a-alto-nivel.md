@@ -38,9 +38,9 @@ Tambien se sabe que la empresa "RandomCameraReviews" planea distribuir mayorment
 
 ### Modelo de datos
 #### Modelo de entidades de base de datos
-![](http://drive.google.com/uc?export=view&id=1fS7ydgDMT1t-n6vlYP86IgJ8r18a-OmT)
+![](http://drive.google.com/uc?export=view&id=1Ke-SxaTX5ZQCVlbOM0jYT2H_di_9YPfF)
 #### Modelo entidad relación de base de datos
-![](http://drive.google.com/uc?export=view&id=1d4anJmA4LH027tOx6UcAnqXGBQVlyCqs)
+![](http://drive.google.com/uc?export=view&id=15D7nYEhKpZFAB6Y7R4QfFgp7yG8jzZNf)
 #### Modelos Json
 ##### get_review
 ###### Entrada

@@ -39,10 +39,10 @@ Tambien se sabe que la empresa "RandomCameraReviews" planea distribuir mayorment
 ### 1.2.2. Modelo de datos
 #### 1.2.2.1. Modelo de entidades de base de datos
 ![](http://drive.google.com/uc?export=view&id=1Ke-SxaTX5ZQCVlbOM0jYT2H_di_9YPfF)
-#### Modelo entidad relación de base de datos
+#### 1.2.2.2. Modelo entidad relación de base de datos
 ![](http://drive.google.com/uc?export=view&id=15D7nYEhKpZFAB6Y7R4QfFgp7yG8jzZNf)
-#### 1.2.2.2. Modelos Json
-##### 1.2.2.2.1. get_review
+#### 1.2.2.3. Modelos Json
+##### 1.2.2.3.1. get_review
 ###### Entrada
 ```javascript
 {id_review: "1"}
@@ -54,13 +54,13 @@ Tambien se sabe que la empresa "RandomCameraReviews" planea distribuir mayorment
 	id_review: "1",
 	title: "Título ejemplo",
 	images: [imgs],
-	editor_name: "Editor 1",
 	editor_id: "1",
-	content: "Contenido de la reseña"
+	content: "Contenido de la reseña",
+        product_id: "1"
     }
 }
 ```
-##### 1.2.2.2.2. search_review
+##### 1.2.2.3.2. search_review
 ###### Entrada
 ```javascript
 {review_to_search: "review a buscar"}
@@ -72,20 +72,20 @@ Tambien se sabe que la empresa "RandomCameraReviews" planea distribuir mayorment
 	{
 	    id: "1",
 	    title: "Título review",
-	    editor_name: "Editor 1",
 	    editor_id: "1"
 	}
     ]
 }
 ```
-##### 1.2.2.2.3. upload_review
+##### 1.2.2.3.3. upload_review
 ###### Entrada
 ```javascript
 {
     title: "Título reseña",
     images: [imgs],
     content: "Contenido reseña",
-    editor_id: "1"
+    editor_id: "1",
+    product_id: "1"
 }
 ```
 ###### Salida
